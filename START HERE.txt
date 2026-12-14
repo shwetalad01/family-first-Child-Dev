@@ -1,0 +1,2 @@
+Double-click index.html to open the website in your browser.
+This is an offline preview: the enquiry form shows the thank-you message but does not send anything.
